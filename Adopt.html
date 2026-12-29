@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
 <style>
 .catbtn{position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;width:250px;height:148px;margin-top:34px;padding:18px 62px 8px;background-color:#6F45B5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 250 148'%3E%3Cg stroke='white' stroke-opacity='.85' stroke-width='2.5' stroke-linecap='round' fill='none'%3E%3Cpath d='M14 78 L52 74M14 91 L52 91M14 104 L52 108M236 78 L198 74M236 91 L198 91M236 104 L198 108'/%3E%3C/g%3E%3C/svg%3E");background-size:100% 100%;background-repeat:no-repeat;color:#FFFFFF!important;border-radius:50% 50% 46% 46%/58% 58% 42% 42%;text-decoration:none;font-weight:700;font-size:19px;line-height:1.2}
-.catbtn::before,.catbtn::after{content:"";position:absolute;top:-30px;width:64px;height:62px;background:#6F45B5;clip-path:polygon(0 100%,22% 0,100% 100%);z-index:-1}
+.catbtn::before,.catbtn::after{content:"";position:absolute;top:-30px;width:64px;height:62px;background:#6F45B5;clip-path:polygon(0 100%,22% 0,100% 100%);pointer-events:none}
 .catbtn::before{left:24px;transform:rotate(-10deg)}
 .catbtn::after{right:24px;transform:scaleX(-1) rotate(-10deg)}
 .catbtn:hover{background-color:#54328F}

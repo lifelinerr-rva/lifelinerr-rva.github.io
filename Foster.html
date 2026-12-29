@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foster with LiFELINE</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#6F45B5}a:hover{color:#54328F}
+input,textarea,select{font-family:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #7A7A7A;border-radius:10px;background:#FFFFFF;color:#333333;box-sizing:border-box;width:100%}
+label,legend{font-size:15px;font-weight:600;color:#333333}
+.fv-opt{display:flex;align-items:center;gap:10px;padding:12px 16px;border:1.5px solid #7A7A7A;border-radius:12px;cursor:pointer;font-weight:600;position:relative;flex:1 1 180px;min-width:0;background:#FFFFFF}
+.fv-opt input{position:absolute;opacity:0;width:100%;height:100%;left:0;top:0;margin:0;padding:0;cursor:pointer}
+.fv-opt span.mark{width:20px;height:20px;border:2px solid #7A7A7A;border-radius:50%;flex:none;box-sizing:border-box}
+.fv-opt:has(input:checked),#apply:target .formcard:not(:has(input[name=path]:checked)) .o-foster,#volunteer:target ~ .formcard:not(:has(input[name=path]:checked)) .o-other{border-color:#6F45B5;background:#EFEAF8}
+.fv-opt:has(input:checked) span.mark,#apply:target .formcard:not(:has(input[name=path]:checked)) .o-foster span.mark,#volunteer:target ~ .formcard:not(:has(input[name=path]:checked)) .o-other span.mark{border-color:#6F45B5;background:#6F45B5;box-shadow:inset 0 0 0 3px #EFEAF8}
+.fv-opt:has(input:focus-visible){outline:3px solid #19A9E5;outline-offset:2px}
+.fv-foster,.fv-other{display:none}
+.formcard:has(#p-foster:checked) .fv-foster,.formcard:has(#p-both:checked) .fv-foster,#apply:target .formcard:not(:has(input[name=path]:checked)) .fv-foster{display:flex}
+.formcard:has(#p-other:checked) .fv-other,.formcard:has(#p-both:checked) .fv-other,#volunteer:target ~ .formcard:not(:has(input[name=path]:checked)) .fv-other{display:flex}
+.formcard:has(input[name=path]:checked) .fv-hint,#apply:target .formcard .fv-hint,#volunteer:target ~ .formcard .fv-hint{display:none}
+.fv-check{display:flex;align-items:center;gap:10px;font-weight:400}
+.fv-check input{width:20px;height:20px;padding:0;margin:0;accent-color:#6F45B5}
+</style>
+<style>.wwd{grid-template-columns:repeat(4,1fr)}@media(max-width:900px){.wwd{grid-template-columns:repeat(2,1fr)}}@media(max-width:540px){.wwd{grid-template-columns:1fr}}</style>
+</head>
+<body style="margin:0">
+
+<div style="background:#FFFFFF;color:#333333;font-family:Lato,system-ui,sans-serif;font-size:18px;line-height:1.55;width:100%;overflow-x:hidden">
+
+<header style="max-width:1200px;margin:0 auto;padding:20px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px">
+<a href="index.html" style="display:block;padding:4px 0"><img src="8fd4bc4c67eac6d761da0c64481fc34d.png" alt="LiFELINE R&amp;R, Resource &amp; Rescue. Home" style="height:56px;width:auto;display:block"></a>
+<nav style="display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px">
+<a href="index.html" style="padding:12px 12px;text-decoration:none;color:#333333;font-weight:500;font-size:16px">Home</a>
+<a href="About.html" style="padding:12px 12px;text-decoration:none;color:#333333;font-weight:500;font-size:16px">About</a>
+<a href="Foster.html" style="padding:12px 12px;text-decoration:none;color:#6F45B5;font-weight:600;font-size:16px;border-bottom:3px solid #19A9E5">Foster</a>
+<a href="Adopt.html" style="padding:12px 12px;text-decoration:none;color:#333333;font-weight:500;font-size:16px">Adopt</a>
+<a href="Impact.html" style="padding:12px 12px;text-decoration:none;color:#333333;font-weight:500;font-size:16px">Impact</a><a href="NeedHelp.html" style="padding:12px 12px;text-decoration:none;color:#333333;font-weight:500;font-size:16px">Need help?</a>
+<a href="Give.html" style="margin-left:8px;padding:12px 24px;background:#6F45B5;color:#FFFFFF;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px">Donate</a>
+</nav>
+</header>
+
+<section style="max-width:1200px;margin:0 auto;padding:56px 24px 40px;display:flex;flex-wrap:wrap;align-items:center;gap:32px 56px">
+<div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<h1 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:clamp(32px,5.5vw,44px);line-height:1.05;letter-spacing:-0.015em">Foster with LiFELINE</h1>
+<p style="margin:0;font-size:20px;color:#444444;max-width:620px">We have no shelter building, so every cat in our care lives in a foster home. Fostering is the one thing that most limits how many cats we can help. Experience isn&rsquo;t necessary. We just need to know where we&rsquo;re starting.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px"><a href="#apply" style="padding:15px 28px;background:#6F45B5;color:#FFFFFF;border-radius:999px;text-decoration:none;font-weight:600;font-size:17px">Apply to foster</a><a href="#volunteer" style="padding:13px 26px;border:2px solid #6F45B5;color:#6F45B5;border-radius:999px;text-decoration:none;font-weight:600;font-size:17px">Volunteer another way</a></div>
+</div>
+<div style="flex:1 1 360px;min-width:0"><img src="4711bc3e8825fd46c1b2101a8a505ea0.jpg" alt="Newborn kittens about a week old" style="width:100%;aspect-ratio:4 / 3;border-radius:24px;object-fit:cover;display:block"></div>
+</section>
+
+<section style="max-width:1200px;margin:0 auto;padding:32px 24px 56px;display:flex;flex-direction:column;gap:28px">
+<h2 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:clamp(26px,4.2vw,32px);line-height:1.1">Two ways to foster</h2><div style="width:56px;height:4px;background:#19A9E5;border-radius:2px"></div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 400px;min-width:0;background:#EFEAF8;border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+<h3 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:28px">Longer-term fostering</h3>
+<p style="margin:0;color:#333333;font-size:17px">Give a cat or kittens a safe, loving place to grow, recover or simply wait for the right home. How long a cat stays depends on what they need. Some are ready for a home in a few weeks. Others need several months or longer. We&rsquo;ll talk it through with you before you commit.</p>
+<p style="margin:0;color:#333333;font-size:17px">Saying yes once doesn't commit you to anything more. You can pause, take a break or say no to a particular cat whenever you need to.</p>
+<a href="#apply" style="margin-top:auto;align-self:flex-start;padding:14px 26px;background:#6F45B5;color:#FFFFFF;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px">Apply to foster</a>
+</div>
+<div style="flex:1 1 400px;min-width:0;background:#E3F4FC;border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+<h3 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:28px">Short-term fostering</h3>
+<p style="margin:0;color:#333333;font-size:17px">Some of our adoptable cats need a two-week break from the PetSmart adoption center. Cats still waiting for homes take this break after about three weeks there. You can help by opening your home for one two-week stay at a time.</p>
+<p style="margin:0;color:#333333;font-size:17px">A small fraction of your life can make a lasting difference in theirs.</p>
+<a href="https://www.zeffy.com/en-US/ticketing/purr-fectly-temporary" style="margin-top:auto;align-self:flex-start;padding:14px 26px;background:#6F45B5;color:#FFFFFF;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px">Sign up for short-term fostering</a>
+</div>
+</div>
+</section>
+
+<section style="background:#F5F5F5;padding:72px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:28px">
+<h2 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:clamp(26px,4.2vw,32px);line-height:1.1">How it works</h2>
+<div class="wwd" style="display:grid;gap:20px">
+<div style="flex:1 1 240px;min-width:0;border:1px solid #E3E3E3;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:34px;color:#6F45B5;line-height:1">1</span><h3 style="margin:0;font-size:19px;font-weight:600">Apply</h3><p style="margin:0;font-size:16px;color:#444444">Tell us about your home, any pets you have, and any experience with cats.</p></div>
+<div style="flex:1 1 240px;min-width:0;border:1px solid #E3E3E3;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:34px;color:#6F45B5;line-height:1">2</span><h3 style="margin:0;font-size:19px;font-weight:600">Share your availability</h3><p style="margin:0;font-size:16px;color:#444444">Tell us when you can foster, when you can&rsquo;t and when you might be able to help. We&rsquo;ll always check with you before making plans.</p></div>
+<div style="flex:1 1 240px;min-width:0;border:1px solid #E3E3E3;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:34px;color:#6F45B5;line-height:1">3</span><h3 style="margin:0;font-size:19px;font-weight:600">We talk it through</h3><p style="margin:0;font-size:16px;color:#444444">We follow up about the kind of fostering that fits your home and schedule.</p></div>
+<div style="flex:1 1 240px;min-width:0;border:1px solid #E3E3E3;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:34px;color:#6F45B5;line-height:1">4</span><h3 style="margin:0;font-size:19px;font-weight:600">A cat comes to you</h3><p style="margin:0;font-size:16px;color:#444444">We arrange the handoff in whatever way works for your situation. Sheri is your contact for any questions along the way.</p></div>
+</div>
+</div>
+</section>
+
+<section style="max-width:1200px;margin:0 auto;padding:72px 24px 24px;display:flex;flex-direction:column;gap:28px"><h2 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:clamp(26px,4.2vw,32px);line-height:1.1">What fosters can expect</h2><div style="width:56px;height:4px;background:#19A9E5;border-radius:2px"></div><div class="wwd" style="display:grid;gap:20px"><div style="flex:1 1 300px;min-width:0;background:#EFEAF8;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px"><h3 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:22px">What you&rsquo;ll do</h3><p style="margin:0;font-size:17px;color:#333333">Along with meals and a clean litter box, you&rsquo;ll spend time getting to know your foster. Does she head straight for your lap or wait until the house is quiet to come out? Those little things help us find the right home.</p></div><div style="flex:1 1 300px;min-width:0;background:#E3F4FC;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px"><h3 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:22px">What LiFELINE provides</h3><p style="margin:0;font-size:17px;color:#333333">LiFELINE covers veterinary care and medications. We can also provide food, litter and other supplies. If you&rsquo;d like to use what you already have at home, that&rsquo;s fine, too.</p></div><div style="flex:1 1 300px;min-width:0;background:#E3F4FC;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px"><h3 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:22px">When it&rsquo;s time to say goodbye</h3><p style="margin:0;font-size:17px;color:#333333">It&rsquo;s easy to get attached. Saying goodbye can be hard, even when you&rsquo;re happy for them. You can take a break between fosters and let us know when you&rsquo;re ready again.</p></div><div style="flex:1 1 300px;min-width:0;background:#EFEAF8;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px"><h3 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:22px">Questions or a change of plans</h3><p style="margin:0;font-size:17px;color:#333333">Before you commit, let&rsquo;s talk about your schedule, the care this cat needs and how you&rsquo;ll get in touch with us. If something changes during a placement, please let us know as soon as you can.</p></div></div></section>
+
+<section style="max-width:1200px;margin:0 auto;padding:40px 24px 8px"><div style="background:#E3F4FC;border-radius:24px;padding:36px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px"><div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:10px"><h2 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:32px;line-height:1.1">Volunteer another way</h2><p style="margin:0;font-size:17px;color:#333333">Could you give a cat a ride to an appointment, take adoption photos or help us keep up with paperwork? Tell us what you enjoy doing and when you&rsquo;re available.</p></div><a href="#volunteer" style="padding:14px 26px;background:#6F45B5;color:#FFFFFF;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px">Volunteer another way</a></div></section>
+
+<!-- BUILD NOTE: this application must live at lifelinerr.com/volunteer so the QR codes on printed foster materials keep working. -->
+<section id="apply" style="max-width:1200px;margin:0 auto;padding:48px 24px 80px">
+<span id="volunteer"></span>
+<div class="formcard" style="max-width:720px;background:#FFFFFF;border:1px solid #E3E3E3;border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:28px">Apply to foster or volunteer</h2>
+<fieldset style="border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px"><legend style="padding:0 0 8px">How would you like to help?</legend><div style="display:flex;flex-wrap:wrap;gap:10px"><label class="fv-opt o-foster"><input type="radio" name="path" id="p-foster" value="foster"><span class="mark"></span>Fostering</label><label class="fv-opt o-other"><input type="radio" name="path" id="p-other" value="other"><span class="mark"></span>Other volunteer work</label><label class="fv-opt o-both"><input type="radio" name="path" id="p-both" value="both"><span class="mark"></span>Both</label></div></fieldset>
+<p class="fv-hint" style="margin:0;font-size:15px;color:#444444">Choose an option above and we&rsquo;ll show the questions that fit.</p>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="fn">Your full name</label><input id="fn" type="text"></div>
+<div style="display:flex;flex-wrap:wrap;gap:20px"><div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:6px"><label for="fp">Phone number</label><input id="fp" type="tel"></div><div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:6px"><label for="fe">Email address</label><input id="fe" type="email"></div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="fc">City or town</label><input id="fc" type="text"></div>
+<div class="fv-foster" style="flex-direction:column;gap:20px"><div style="display:flex;flex-direction:column;gap:6px"><label for="fh">How many cats could you foster at once?</label><input id="fh" type="number" min="0"></div><div style="display:flex;flex-direction:column;gap:6px"><label for="fx">Your experience with cats</label><textarea id="fx" rows="3" style="resize:vertical"></textarea></div><div style="display:flex;flex-direction:column;gap:6px"><label for="fd">Tell us when you can foster, when you can&rsquo;t and when you might be able to help. We&rsquo;ll always check with you before making plans.</label><textarea id="fd" rows="3" style="resize:vertical"></textarea></div></div>
+<div class="fv-other" style="flex-direction:column;gap:20px"><fieldset style="border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px"><legend style="padding:0 0 8px">What would you enjoy helping with? <span style="font-weight:400;color:#666666">(Choose any)</span></legend><label class="fv-check"><input type="checkbox">Rides to vet appointments or transport</label><label class="fv-check"><input type="checkbox">Adoption photos</label><label class="fv-check"><input type="checkbox">Paperwork and admin help</label><label class="fv-check"><input type="checkbox">Events and PetSmart adoption days</label><label class="fv-check"><input type="checkbox">Social media</label><label class="fv-check"><input type="checkbox">Something else</label></fieldset><div style="display:flex;flex-direction:column;gap:6px"><label for="fa">When are you usually available?</label><textarea id="fa" rows="3" style="resize:vertical" placeholder="For example, weekday evenings or Saturday mornings"></textarea></div></div>
+<div><button type="button" style="padding:15px 30px;background:#6F45B5;color:#FFFFFF;border:0;border-radius:999px;font-family:inherit;font-weight:600;font-size:17px;cursor:pointer">Submit application</button></div>
+<p style="margin:0;font-size:14px;color:#666666">[Preview only. Nothing here is sent anywhere. The live version will be a single Airtable form with questions that show or hide depending on the option chosen.]</p>
+</div>
+</section>
+
+<footer style="background:#333333;color:#FFFFFF;padding:48px 24px 36px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-wrap:wrap;gap:24px 64px;justify-content:space-between;font-size:16px">
+<img src="cf4fdde2ee79938953415cbc8a1433b4.png" alt="LiFELINE R&amp;R, Resource &amp; Rescue" style="height:56px;width:auto;display:block">
+<a href="mailto:lifelinerr.rva@gmail.com" style="color:#FFFFFF;text-decoration:none;padding:6px 0">lifelinerr.rva@gmail.com</a>
+<a href="tel:8043996606" style="color:#FFFFFF;text-decoration:none;padding:6px 0">804-399-6606</a>
+</div>
+<p style="margin:0;font-size:14px;color:#C8C8C8">&copy; 2026 LiFELINE R&amp;R. A registered nonprofit.</p>
+</div>
+</footer>
+
+</div>
+
+</body>
+</html>

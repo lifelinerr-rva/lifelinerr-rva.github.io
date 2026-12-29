@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: Foster availability</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#6F45B5}a:hover{color:#54328F}
+input,textarea,select{font-family:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #7A7A7A;border-radius:10px;background:#FFFFFF;color:#333333;box-sizing:border-box;width:100%}
+label{font-size:15px;font-weight:600;color:#333333}
+
+.st-a{background:#DDF1FA;border-color:#19A9E5;color:#0B4F6C}
+.st-u{background:#EDEDED;border-color:#7A7A7A;color:#444444}
+.st-p{background:#EFEAF8;border-color:#6F45B5;color:#54328F;border-style:dashed}
+.st-0{background:#FFFFFF;border-color:#D8D8D8;color:#444444}
+.st-x{background:#FDECEA;border-color:#B42318;color:#7A1710}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cd{border:1.5px solid;border-radius:8px;min-height:40px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:13px;font-weight:700;line-height:1.1}
+.cd i{font-style:normal;font-size:11px;font-weight:600}
+.cdh{font-size:11px;text-align:center;color:#444444;font-weight:700}
+.sw{display:inline-flex;align-items:center;gap:6px;font-size:13px}
+.sw b{width:18px;height:18px;border:1.5px solid;border-radius:5px;display:inline-flex;align-items:center;justify-content:center;font-size:11px}
+.ph{width:100%;max-width:380px;border:10px solid #333333;border-radius:38px;background:#FFFFFF;padding:18px 14px 20px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px}
+.ph:has(#pause:checked) .calwrap{opacity:.35}
+.pausenote{display:none}
+.ph:has(#pause:checked) .pausenote{display:block}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg label{position:relative;padding:8px 12px;border:1.5px solid #7A7A7A;border-radius:999px;font-size:14px;font-weight:600;cursor:pointer;background:#FFF}
+.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg label:has(input:checked){background:#6F45B5;border-color:#6F45B5;color:#FFF}
+.seg label:has(input:focus-visible){outline:3px solid #19A9E5;outline-offset:2px}
+.strip{display:flex;gap:2px;flex-wrap:wrap}
+.strip span{width:22px;height:26px;border:1.5px solid;border-radius:5px;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+.tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:700}
+</style>
+
+</head>
+<body style="margin:0">
+
+<div style="background:#FFFFFF;color:#333333;font-family:Lato,system-ui,sans-serif;font-size:18px;line-height:1.55;width:100%;overflow-x:hidden">
+<header style="max-width:1200px;margin:0 auto;padding:20px 24px;display:flex;align-items:center;gap:16px"><img src="8fd4bc4c67eac6d761da0c64481fc34d.png" alt="LiFELINE R&amp;R" style="height:56px;width:auto;display:block"></header>
+<div style="background:#FFF3D6;color:#7A4B00;text-align:center;padding:12px 24px;font-size:15px;font-weight:700">PREVIEW ONLY &mdash; a mockup of a future feature. All names, dates and entries are fictional. Nothing here collects, stores or sends information, and this page is not part of the public site.</div>
+
+<section style="max-width:1200px;margin:0 auto;padding:48px 24px 16px;display:flex;flex-direction:column;gap:14px">
+<p style="margin:0;font-size:14px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:#6F45B5">Private foster calendar &middot; mockup</p>
+<h1 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:clamp(32px,5.5vw,44px);line-height:1.05;letter-spacing:-0.015em">Share your availability</h1>
+<p style="margin:0;font-size:19px;color:#444444;max-width:760px">Three screens: the one entry point, what a foster sees on a phone, and the coordinator&rsquo;s private view.</p>
+</section>
+
+<section style="max-width:1200px;margin:0 auto;padding:24px 24px 24px">
+<div style="background:#FFFFFF;border:1px solid #E3E3E3;border-radius:24px;padding:32px;display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;background:#EFEAF8;border:0">
+<div style="flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:14px"><p style="margin:0;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#54328F">1 &middot; The entry point (one link for emails and campaigns)</p>
+<p style="margin:0;font-size:18px;color:#333333">We understand that schedules change and that fostering may fit into your life more easily at some times than others. Our private foster calendar allows you to let us know when you&rsquo;re available, when you&rsquo;re not, and when you might be able to help. Updating your availability doesn&rsquo;t obligate you to accept a placement. We&rsquo;ll always check with you first.</p>
+<div><a href="#foster-view" style="display:inline-block;padding:15px 28px;background:#6F45B5;color:#FFFFFF;border-radius:999px;text-decoration:none;font-weight:600;font-size:17px">Update My Availability</a></div></div>
+<div style="flex:1 1 280px;min-width:0;background:#FFFFFF;border-radius:16px;padding:20px 22px;font-size:16px;color:#333333;display:flex;flex-direction:column;gap:8px"><strong>Who sees what</strong><span>&bull; New visitors: a link to apply to foster.</span><span>&bull; Approved fosters: sign in, then see and edit only their own entries.</span><span>&bull; No public list of names or schedules.</span></div>
+</div>
+</section>
+
+<section id="foster-view" style="max-width:1200px;margin:0 auto;padding:40px 24px 24px;scroll-margin-top:12px">
+<p style="margin:0 0 16px;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#54328F">2 &middot; What a foster sees on a phone (fictional example)</p>
+<div style="display:flex;flex-wrap:wrap;gap:32px 56px;align-items:flex-start">
+<div class="ph">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px"><strong style="font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:20px">My availability</strong><span style="font-size:13px;color:#444444">Sample foster A</span></div>
+<div class="pausenote" style="background:#FFF3D6;color:#7A4B00;border-radius:10px;padding:10px 12px;font-size:14px;font-weight:600">Paused. We won&rsquo;t ask about placements until you turn this off.</div>
+<div class="calwrap" style="display:flex;flex-direction:column;gap:10px">
+<div style="font-weight:700;text-align:center">January 2027</div>
+<div class="seg" style="justify-content:center"><label><input type="radio" name="mark" checked>Available</label><label><input type="radio" name="mark">Unavailable</label><label><input type="radio" name="mark">Possibly &mdash; please ask</label></div>
+<div class="cal"><div class="cdh">S</div><div class="cdh">M</div><div class="cdh">T</div><div class="cdh">W</div><div class="cdh">T</div><div class="cdh">F</div><div class="cdh">S</div><div></div><div></div><div></div><div></div><div></div><div class="cd st-0">1<i></i></div><div class="cd st-0">2<i></i></div><div class="cd st-0">3<i></i></div><div class="cd st-a">4<i>✓</i></div><div class="cd st-a">5<i>✓</i></div><div class="cd st-a">6<i>✓</i></div><div class="cd st-a">7<i>✓</i></div><div class="cd st-a">8<i>✓</i></div><div class="cd st-a">9<i>✓</i></div><div class="cd st-a">10<i>✓</i></div><div class="cd st-0">11<i></i></div><div class="cd st-0">12<i></i></div><div class="cd st-0">13<i></i></div><div class="cd st-0">14<i></i></div><div class="cd st-u">15<i>✕</i></div><div class="cd st-u">16<i>✕</i></div><div class="cd st-u">17<i>✕</i></div><div class="cd st-0">18<i></i></div><div class="cd st-0">19<i></i></div><div class="cd st-0">20<i></i></div><div class="cd st-0">21<i></i></div><div class="cd st-p">22<i>?</i></div><div class="cd st-p">23<i>?</i></div><div class="cd st-p">24<i>?</i></div><div class="cd st-0">25<i></i></div><div class="cd st-0">26<i></i></div><div class="cd st-0">27<i></i></div><div class="cd st-0">28<i></i></div><div class="cd st-0">29<i></i></div><div class="cd st-0">30<i></i></div><div class="cd st-0">31<i></i></div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><span class="sw"><b class="st-a">✓</b>Available</span><span class="sw"><b class="st-u">✕</b>Unavailable</span><span class="sw"><b class="st-p">?</b>Possibly available &mdash; please ask</span><span class="sw"><b class="st-0"></b>Not marked (unknown)</span></div>
+</div>
+<div style="background:#F5F5F5;border-radius:12px;padding:12px 14px;font-size:14px;display:flex;flex-direction:column;gap:6px"><strong>Selected: Jan 4&ndash;10</strong><span>All day &middot; or choose specific times</span><span style="display:flex;gap:8px;flex-wrap:wrap"><span class="tag" style="background:#FFFFFF;border:1px solid #7A7A7A">Edit</span><span class="tag" style="background:#FFFFFF;border:1px solid #7A7A7A">Clear</span></span></div>
+<label style="display:flex;gap:10px;align-items:center;font-weight:600;font-size:15px"><input type="checkbox" id="pause" style="width:20px;height:20px;padding:0;accent-color:#6F45B5">Pause my availability for now</label>
+<div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:15px">Stays I can do</strong><div class="seg"><label><input type="radio" name="len">Short (two weeks)</label><label><input type="radio" name="len">Longer</label><label><input type="radio" name="len" checked>Either</label></div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="cap" style="font-size:15px">How many cats at once?</label><input id="cap" type="number" value="2" style="max-width:100px"></div>
+<fieldset style="border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:6px"><legend style="padding:0 0 4px">I can take</legend><label class="fv-chk" style="display:flex;gap:8px;align-items:center;font-weight:400"><input type="checkbox" style="width:18px;height:18px;padding:0">Adults</label><label style="display:flex;gap:8px;align-items:center;font-weight:400"><input type="checkbox" checked style="width:18px;height:18px;padding:0">Kittens</label><label style="display:flex;gap:8px;align-items:center;font-weight:400"><input type="checkbox" style="width:18px;height:18px;padding:0">Bottle babies</label><label style="display:flex;gap:8px;align-items:center;font-weight:400"><input type="checkbox" style="width:18px;height:18px;padding:0">Mothers with litters</label></fieldset>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="nt" style="font-size:15px">Notes (optional)</label><textarea id="nt" rows="2" placeholder="For example, away the first weekend of the month"></textarea></div>
+<div style="font-size:13px;color:#444444">Last confirmed: December 10, 2026 (fictional)</div>
+<div><span style="display:inline-block;padding:13px 24px;background:#6F45B5;color:#FFFFFF;border-radius:999px;font-weight:600;font-size:16px">Confirm my availability</span></div>
+</div>
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:14px;font-size:17px;color:#333333">
+<h2 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:28px">How it would work</h2>
+<p style="margin:0">A foster taps a date, a range or specific times and marks it Available, Unavailable or &ldquo;Possibly available &mdash; please ask.&rdquo; Dates they don&rsquo;t mark stay unknown, never assumed. They can edit or clear any entry, or pause everything for a while, without reapplying.</p>
+<p style="margin:0">Marks use a symbol as well as a color (&check;, &cross;, ?) so they read clearly for everyone. Try the buttons on the phone: the status choices and the pause switch respond.</p>
+</div>
+</div>
+</section>
+
+<section style="max-width:1200px;margin:0 auto;padding:40px 24px 24px">
+<p style="margin:0 0 16px;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#54328F">3 &middot; Coordinator view &middot; private, not in public navigation (fictional example)</p>
+<div style="background:#FFFFFF;border:1px solid #E3E3E3;border-radius:24px;padding:32px">
+<h2 style="margin:0 0 6px;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:28px">Who can take two kittens for a full two-week break?</h2>
+<p style="margin:0 0 14px;font-size:16px;color:#444444">Searching: 2 kittens &middot; two weeks &middot; Jan 4&ndash;17. Suggestions only. Nothing is placed automatically, and every foster is contacted first.</p>
+<div style="display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:6px"><span class="sw"><b class="st-a">✓</b>Available</span><span class="sw"><b class="st-u">✕</b>Unavailable</span><span class="sw"><b class="st-p">?</b>Possibly available &mdash; please ask</span><span class="sw"><b class="st-0"></b>Not marked (unknown)</span><span class="sw"><b class="st-x">!</b>Already has a placement</span></div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:14px 0;border-top:1px solid #E3E3E3"><div style="flex:1 1 200px;min-width:0"><div style="font-weight:700">Sample foster A</div><div style="font-size:14px;color:#444444">2 kittens, short or longer stays</div></div><div style="flex:0 1 auto"><div class="strip"><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span></div></div><div style="flex:1 1 220px;min-width:0"><span class="tag" style="background:#DDF1FA;color:#0B4F6C">Full coverage</span></div></div><div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:14px 0;border-top:1px solid #E3E3E3"><div style="flex:1 1 200px;min-width:0"><div style="font-weight:700">Sample foster B</div><div style="font-size:14px;color:#444444">1&ndash;2 kittens, short stays</div></div><div style="flex:0 1 auto"><div class="strip"><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-0" title=""></span><span class="st-0" title=""></span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span></div></div><div style="flex:1 1 220px;min-width:0"><span class="tag" style="background:#FFF3D6;color:#7A4B00">Gap: Jan 11&ndash;12 not marked</span></div></div><div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:14px 0;border-top:1px solid #E3E3E3"><div style="flex:1 1 200px;min-width:0"><div style="font-weight:700">Sample foster C</div><div style="font-size:14px;color:#444444">2 kittens, either</div></div><div style="flex:0 1 auto"><div class="strip"><span class="st-p" title="">?</span><span class="st-p" title="">?</span><span class="st-p" title="">?</span><span class="st-p" title="">?</span><span class="st-p" title="">?</span><span class="st-p" title="">?</span><span class="st-p" title="">?</span><span class="st-p" title="">?</span><span class="st-p" title="">?</span><span class="st-p" title="">?</span><span class="st-p" title="">?</span><span class="st-p" title="">?</span><span class="st-p" title="">?</span><span class="st-p" title="">?</span></div></div><div style="flex:1 1 220px;min-width:0"><span class="tag" style="background:#EFEAF8;color:#54328F">Tentative: ask first</span></div></div><div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:14px 0;border-top:1px solid #E3E3E3"><div style="flex:1 1 200px;min-width:0"><div style="font-weight:700">Sample foster D</div><div style="font-size:14px;color:#444444">2 kittens, short stays</div></div><div style="flex:0 1 auto"><div class="strip"><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-x" title="">!</span><span class="st-x" title="">!</span><span class="st-x" title="">!</span><span class="st-x" title="">!</span><span class="st-x" title="">!</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span></div></div><div style="flex:1 1 220px;min-width:0"><span class="tag" style="background:#FDECEA;color:#7A1710">Conflict: already has a placement Jan 8&ndash;12</span></div></div><div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:14px 0;border-top:1px solid #E3E3E3"><div style="flex:1 1 200px;min-width:0"><div style="font-weight:700">Sample foster E</div><div style="font-size:14px;color:#444444">2 kittens, either</div></div><div style="flex:0 1 auto"><div class="strip"><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-a" title="">✓</span><span class="st-u" title="">✕</span><span class="st-u" title="">✕</span><span class="st-u" title="">✕</span><span class="st-u" title="">✕</span><span class="st-u" title="">✕</span><span class="st-u" title="">✕</span><span class="st-u" title="">✕</span><span class="st-u" title="">✕</span></div></div><div style="flex:1 1 220px;min-width:0"><span class="tag" style="background:#FFF3D6;color:#7A4B00">Gap: unavailable from Jan 10</span></div></div>
+</div></section>
+
+<section style="max-width:1200px;margin:0 auto;padding:24px 24px 72px">
+<div style="background:#FFFFFF;border:1px solid #E3E3E3;border-radius:24px;padding:32px;background:#F5F5F5;border:0;display:flex;flex-direction:column;gap:10px">
+<h2 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:24px">Before anything like this goes live</h2>
+<p style="margin:0;font-size:16px;color:#333333">Sign-in and server-side access checks on every record. A shared link alone must never grant access. Testing with two separate foster accounts, a signed-out visitor and the administrator account. This mockup shows the idea only.</p>
+</div></section>
+
+<footer style="background:#333333;color:#FFFFFF;padding:48px 24px 36px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-wrap:wrap;gap:24px 64px;justify-content:space-between;font-size:16px">
+<img src="cf4fdde2ee79938953415cbc8a1433b4.png" alt="LiFELINE R&amp;R, Resource &amp; Rescue" style="height:56px;width:auto;display:block">
+<a href="mailto:lifelinerr.rva@gmail.com" style="color:#FFFFFF;text-decoration:none;padding:6px 0">lifelinerr.rva@gmail.com</a>
+<a href="tel:8043996606" style="color:#FFFFFF;text-decoration:none;padding:6px 0">804-399-6606</a>
+</div>
+<p style="margin:0;font-size:14px;color:#C8C8C8">&copy; 2026 LiFELINE R&amp;R. A registered nonprofit.</p>
+</div>
+</footer>
+</div>
+
+</body>
+</html>

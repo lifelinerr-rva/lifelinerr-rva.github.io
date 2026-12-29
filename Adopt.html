@@ -8,11 +8,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
 <style>
-.catbtn{position:relative;display:inline-block;margin-top:20px;padding:18px 44px 16px;background:#6F45B5;color:#FFFFFF!important;border-radius:34px;text-decoration:none;font-weight:700;font-size:18px;line-height:1.2}
-.catbtn::before,.catbtn::after{content:"";position:absolute;top:-17px;width:42px;height:34px;background:#6F45B5;clip-path:polygon(0 100%,22% 0,100% 100%)}
-.catbtn::before{left:26px}
-.catbtn::after{right:26px;transform:scaleX(-1)}
-.catbtn:hover,.catbtn:hover::before,.catbtn:hover::after{background:#54328F}
+.catbtn{position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;width:250px;height:148px;margin-top:34px;padding:18px 62px 8px;background-color:#6F45B5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 250 148'%3E%3Cg stroke='white' stroke-opacity='.85' stroke-width='2.5' stroke-linecap='round' fill='none'%3E%3Cpath d='M14 78 L52 74M14 91 L52 91M14 104 L52 108M236 78 L198 74M236 91 L198 91M236 104 L198 108'/%3E%3C/g%3E%3C/svg%3E");background-size:100% 100%;background-repeat:no-repeat;color:#FFFFFF!important;border-radius:50% 50% 46% 46%/58% 58% 42% 42%;text-decoration:none;font-weight:700;font-size:19px;line-height:1.2}
+.catbtn::before,.catbtn::after{content:"";position:absolute;top:-30px;width:64px;height:62px;background:#6F45B5;clip-path:polygon(0 100%,22% 0,100% 100%);z-index:-1}
+.catbtn::before{left:24px;transform:rotate(-10deg)}
+.catbtn::after{right:24px;transform:scaleX(-1) rotate(-10deg)}
+.catbtn:hover{background-color:#54328F}
+.catbtn:hover::before,.catbtn:hover::after{background:#54328F}
+@media(max-width:380px){.catbtn{width:230px;height:136px;padding:16px 56px 6px;font-size:18px}}
 </style>
 <style>
 body{margin:0}
@@ -40,7 +42,7 @@ a{color:#6F45B5}a:hover{color:#54328F}
 <section style="max-width:1200px;margin:0 auto;padding:56px 24px 40px;display:flex;flex-direction:column;gap:16px">
 <h1 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:clamp(32px,5.5vw,44px);line-height:1.05;letter-spacing:-0.015em">Adopt a cat</h1>
 <p style="margin:0;font-size:20px;color:#444444;max-width:680px">Every cat has a personality of their own, and finding the right fit is just as important to us as finding a home. Whether you&rsquo;re looking for a playful kitten, a quiet companion or a pair who would love to stay together, we&rsquo;d love to help you find your match.</p>
-<div style="margin-top:4px"><a class="catbtn" href="https://airtable.com/appoA9fJfWfcUNJ8w/pagLB7UcQDqp8LG2e/form" target="_blank" rel="noopener">Start your application</a></div>
+<div style="margin-top:4px"><a class="catbtn" href="https://airtable.com/appoA9fJfWfcUNJ8w/pagLB7UcQDqp8LG2e/form" target="_blank" rel="noopener">Start your<br>application</a></div>
 </section>
 
 <section style="background:#F5F5F5;padding:72px 24px">
@@ -82,7 +84,7 @@ a{color:#6F45B5}a:hover{color:#54328F}
 <p style="margin:0;color:#444444">The application takes a few minutes. Tell us which cat caught your eye and we will take it from there.</p>
 <!-- BUILD NOTE: add "Which cat are you interested in?" to the Airtable adoption form. Interest in cats on the Petfinder list (including partner rescues' cats) comes to LiFELINE by email through Petfinder, so partner inquiries do not go into Airtable. Confirm this when the Petfinder embed is set up. -->
 </div>
-<a class="catbtn" href="https://airtable.com/appoA9fJfWfcUNJ8w/pagLB7UcQDqp8LG2e/form" target="_blank" rel="noopener">Start your application</a>
+<a class="catbtn" href="https://airtable.com/appoA9fJfWfcUNJ8w/pagLB7UcQDqp8LG2e/form" target="_blank" rel="noopener">Start your<br>application</a>
 </section>
 
 <footer style="background:#333333;color:#FFFFFF;padding:48px 24px 36px">

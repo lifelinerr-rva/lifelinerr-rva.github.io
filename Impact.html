@@ -17,8 +17,8 @@ a{color:#6F45B5}a:hover{color:#54328F}
 .nxt{display:none}
 .impwrap:has(#r-next:checked) .now{display:none}
 .impwrap:has(#r-next:checked) .nxt{display:revert}
-.imp-row{display:grid;grid-template-columns:minmax(0,1fr) 96px 96px;gap:0 12px;align-items:center;padding:16px 0;border-top:1px solid #E3E3E3}
-@media(max-width:520px){.imp-row{grid-template-columns:minmax(0,1fr) 78px 78px;gap:0 8px}}
+.imp-row{display:grid;grid-template-columns:minmax(0,1fr) 96px 96px 96px;gap:0 12px;align-items:center;padding:16px 0;border-top:1px solid #E3E3E3}
+@media(max-width:520px){.imp-row{grid-template-columns:minmax(0,1fr) 78px 78px 78px;gap:0 8px}}
 .imp-row>span:first-child{overflow-wrap:anywhere}
 .imp-n{font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:18px;color:#6F45B5;text-align:center}
 </style>
@@ -60,16 +60,18 @@ a{color:#6F45B5}a:hover{color:#54328F}
 <div style="margin-top:8px;background:#FFFFFF;border:1px solid #E3E3E3;border-radius:20px;padding:8px 24px 12px">
 <div class="imp-row" style="border-top:0;align-items:start;padding-bottom:12px"><span style="font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#444444">Measure</span>
 <span style="text-align:center;line-height:1.25"><span class="now"><strong style="font-size:20px;color:#54328F">2025</strong></span><span class="nxt"><strong style="font-size:20px;color:#54328F">2026</strong><br><span style="font-size:14px;color:#444444">Being finalized</span></span></span>
-<span style="text-align:center;line-height:1.25"><span class="now"><strong style="font-size:20px;color:#54328F">2026</strong><br><span style="font-size:14px;color:#444444">Year to date</span></span><span class="nxt"><strong style="font-size:20px;color:#54328F">2027</strong><br><span style="font-size:14px;color:#444444">Year to date</span></span></span></div>
-<div class="imp-row"><span style="font-size:17px;color:#333333">In care Jan 1</span><span class="imp-n"><span class="now">1</span><span class="nxt">13</span></span><span class="imp-n"><span class="now">13</span><span class="nxt">&ndash;</span></span></div>
-<div class="imp-row"><span style="font-size:17px;color:#333333;font-weight:700">Intakes</span><span class="imp-n"><span class="now">52</span><span class="nxt">163</span></span><span class="imp-n"><span class="now">163</span><span class="nxt">&ndash;</span></span></div>
-<div class="imp-row"><span style="font-size:17px;color:#333333">Adopted through LiFELINE</span><span class="imp-n"><span class="now">17</span><span class="nxt">48</span></span><span class="imp-n"><span class="now">48</span><span class="nxt">&ndash;</span></span></div>
-<div class="imp-row"><span style="font-size:17px;color:#333333">Transferred to partner rescues</span><span class="imp-n"><span class="now">12</span><span class="nxt">42</span></span><span class="imp-n"><span class="now">42</span><span class="nxt">&ndash;</span></span></div>
-<div class="imp-row"><span style="font-size:17px;color:#333333">Reunited with their owners<br><span style="font-size:14px;color:#444444">(includes Medical Care Only and Temporary Crisis Care)</span></span><span class="imp-n"><span class="now">3</span><span class="nxt">11</span></span><span class="imp-n"><span class="now">11</span><span class="nxt">&ndash;</span></span></div>
-<div class="imp-row"><span style="font-size:17px;color:#333333">TNR</span><span class="imp-n"><span class="now">6</span><span class="nxt">19</span></span><span class="imp-n"><span class="now">19</span><span class="nxt">&ndash;</span></span></div>
-<div class="imp-row"><span style="font-size:17px;color:#333333">Other outcomes<br><span style="font-size:14px;color:#444444">(Died in Care, Euthanized)</span></span><span class="imp-n"><span class="now">2</span><span class="nxt">21</span></span><span class="imp-n"><span class="now">21</span><span class="nxt">&ndash;</span></span></div>
-<div class="imp-row"><span style="font-size:17px;color:#333333;font-weight:700">In care Dec 31</span><span class="imp-n"><span class="now">13</span><span class="nxt">35</span></span><span class="imp-n"><span class="now">35</span><span class="nxt">&ndash;</span></span></div>
+<span style="text-align:center;line-height:1.25"><span class="now"><strong style="font-size:20px;color:#54328F">2026</strong><br><span style="font-size:14px;color:#444444">year-to-date</span></span><span class="nxt"><strong style="font-size:20px;color:#54328F">2027</strong><br><span style="font-size:14px;color:#444444">year-to-date</span></span></span>
+<span style="text-align:center;line-height:1.25"><strong style="font-size:20px;color:#54328F">2027</strong><br><span style="font-size:14px;color:#444444">year-to-date</span></span></div>
+<div class="imp-row"><span style="font-size:17px;color:#333333">In care Jan 1</span><span class="imp-n"><span class="now">1</span><span class="nxt">13</span></span><span class="imp-n"><span class="now">13</span><span class="nxt">&ndash;</span></span><span class="imp-n">&ndash;</span></div>
+<div class="imp-row"><span style="font-size:17px;color:#333333;font-weight:700">Intakes</span><span class="imp-n"><span class="now">52</span><span class="nxt">163</span></span><span class="imp-n"><span class="now">163</span><span class="nxt">&ndash;</span></span><span class="imp-n">&ndash;</span></div>
+<div class="imp-row"><span style="font-size:17px;color:#333333">Adopted through LiFELINE</span><span class="imp-n"><span class="now">17</span><span class="nxt">48</span></span><span class="imp-n"><span class="now">48</span><span class="nxt">&ndash;</span></span><span class="imp-n">&ndash;</span></div>
+<div class="imp-row"><span style="font-size:17px;color:#333333">Transferred to partner rescues</span><span class="imp-n"><span class="now">12</span><span class="nxt">42</span></span><span class="imp-n"><span class="now">42</span><span class="nxt">&ndash;</span></span><span class="imp-n">&ndash;</span></div>
+<div class="imp-row"><span style="font-size:17px;color:#333333">Reunited with their owners<br><span style="font-size:14px;color:#444444">(includes Medical Care Only and Temporary Crisis Care)</span></span><span class="imp-n"><span class="now">3</span><span class="nxt">11</span></span><span class="imp-n"><span class="now">11</span><span class="nxt">&ndash;</span></span><span class="imp-n">&ndash;</span></div>
+<div class="imp-row"><span style="font-size:17px;color:#333333">TNR</span><span class="imp-n"><span class="now">6</span><span class="nxt">19</span></span><span class="imp-n"><span class="now">19</span><span class="nxt">&ndash;</span></span><span class="imp-n">&ndash;</span></div>
+<div class="imp-row"><span style="font-size:17px;color:#333333">Other outcomes<br><span style="font-size:14px;color:#444444">(Died in Care, Euthanized)</span></span><span class="imp-n"><span class="now">2</span><span class="nxt">21*</span></span><span class="imp-n"><span class="now">21*</span><span class="nxt">&ndash;</span></span><span class="imp-n">&ndash;</span></div>
+<div class="imp-row"><span style="font-size:17px;color:#333333;font-weight:700">In care Dec 31</span><span class="imp-n"><span class="now">13</span><span class="nxt">35</span></span><span class="imp-n"><span class="now">35</span><span class="nxt">&ndash;</span></span><span class="imp-n">&ndash;</span></div>
 </div>
+<p style="margin:0;font-size:16px"><a href="DifficultSpring.html" style="color:#6F45B5;font-weight:600;text-decoration:none">*A Difficult Spring &mdash; Remembering the kittens we lost in 2026 &rarr;</a></p>
 <p class="nxt" style="margin:0;font-size:15px;color:#444444">Past years: <a href="#" style="color:#6F45B5;font-weight:600">2025</a></p>
 <p style="margin:0;font-size:16px;color:#444444">Every cat is counted once. The cats already in our care at the start of the year, plus the cats who came in, equal the cats who left plus the cats still with us.</p>
 </section>
@@ -86,7 +88,7 @@ a{color:#6F45B5}a:hover{color:#54328F}
 <h2 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:clamp(26px,4.2vw,32px);line-height:1.1">What the numbers can&rsquo;t show</h2>
 <div style="display:flex;flex-wrap:wrap;gap:24px">
 <div style="flex:1 1 380px;min-width:0;background:#FFFFFF;border-radius:24px;overflow:hidden;display:flex;flex-direction:column">
-<img src="cfbd3fc28054a38fd0a18f384629d0de.jpg" alt="Sir Lancelot" style="width:100%;aspect-ratio:4 / 3;object-fit:cover;object-position:50% 14%;display:block">
+<img src="cfbd3fc28054a38fd0a18f384629d0de.jpg" alt="Sir Lancelot" style="width:100%;aspect-ratio:1 / 1;object-fit:cover;object-position:50% 0%;display:block">
 <div style="padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:Lato,system-ui,sans-serif;font-weight:700;font-size:24px">Sir Lancelot</h3><p style="margin:0;font-size:17px;color:#444444">We went to Petersburg to help with a trap-neuter-return project. One look at Sir Lancelot told us he couldn&rsquo;t go back outside. He needed time, veterinary care and a quiet place to heal.</p><a href="Lancelot.html" style="color:#6F45B5;font-weight:600;font-size:17px;padding:6px 0">See Sir Lancelot&rsquo;s recovery &rarr;</a></div>
 </div>
 <div style="flex:1 1 380px;min-width:0;background:#FFFFFF;border-radius:24px;overflow:hidden;display:flex;flex-direction:column">
